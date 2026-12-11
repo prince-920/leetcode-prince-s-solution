@@ -2,15 +2,15 @@ class Solution {
 public:
     bool canMakeArithmeticProgression(vector<int>& arr) {
         int n = arr.size();
-        // for( int i =0 ; i<n;i++){
-        //     for( int j=i+1;j<n;j++){
-        //         if ( arr[i]<arr[j]){
-        //             swap(arr[i],arr[j]);
-        //         }
-        //     }
-        // }
+        for( int i =0 ; i<n;i++){
+            for( int j=i+1;j<n;j++){
+                if ( arr[i]<arr[j]){
+                    swap(arr[i],arr[j]);
+                }
+            }
+        }
 
-        sort( arr.begin(),arr.end());
+       // sort( arr.begin(),arr.end());
         //now the sorted arr is formed
 vector<int>ans;
 
