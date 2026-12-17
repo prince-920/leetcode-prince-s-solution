@@ -12,17 +12,17 @@ public:
     if( people[left]+people[right]<=limit){
       left++;
       right--;
+      boat++;
 
     }
 
     // >limit
     else{
         right--;
-       // boat++ ;
+        boat++ ;
         
     
     }
-  boat++;
  }
  return boat;
         
