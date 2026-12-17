@@ -2,28 +2,26 @@ class Solution {
 public:
     string customSortString(string order, string s) {
 
-    string ans="";
-    unordered_map<int,int>map;
+        // using custom sort [lambda function]
 
-    for( int i =0 ; i<order.length();i++){
-        char temp= order[i];
-        for( int j =0;j<s.length();j++){
-            if(s[j]==temp ){
-                ans= ans+temp;
-            }
-           
-         
+        vector<int>map(26,-1);
+        for( int i =0 ; i<order.length();i++){
+            map[order[i]-'a']=i;
         }
-    }
-    for( int i =0 ; i<s.length();i++){
-    char temp= s[i];
-    if ( order.find(temp)==string::npos){
-        ans+=temp;
-    }
-    }
 
-    
-return ans;
+        // making comprator
+
+        auto myComparator=[map](char  &ch1 , char &ch2 ){
+            return map[ch1-'a']<map[ch2-'a'];
+
+
+        };
+
+
+
+
+        sort(begin(s),end(s),myComparator);
+        return s;
         
     }
 };
