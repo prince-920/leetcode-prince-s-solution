@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0164-maximum-gap](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0209-minimum-size-subarray-sum) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0088-merge-sorted-array) |
+| [0164-maximum-gap](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0229-majority-element-ii) |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -556,4 +559,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0881-boats-to-save-people) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
