@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0118-pascals-triangle) |
 | [0164-maximum-gap](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0198-house-robber) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0322-coin-change) |
