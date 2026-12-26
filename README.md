@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0905-sort-array-by-parity) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0994-rotting-oranges) |
 | [1051-height-checker](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/1051-height-checker) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0697-degree-of-an-array) |
 | [0791-custom-sort-string](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0791-custom-sort-string) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/1207-unique-number-of-occurrences) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 ## Dynamic Programming
 |  |
