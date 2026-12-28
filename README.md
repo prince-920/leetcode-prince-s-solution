@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0263-ugly-number) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0633-sum-of-square-numbers](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0704-binary-search) |
@@ -618,4 +620,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/2221-find-triangular-sum-of-an-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prince-920/leetcode-prince-s-solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
