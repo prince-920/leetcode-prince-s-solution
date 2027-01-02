@@ -1,22 +1,22 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int n = s.size();
-        int count = 0; 
-        int maxcount=0;
+        int ans=0;
+                    int count=0;
 
-        for( int i =0; i<n;i++){
+        for( int i =0 ; i<s.length();i++){
+
             if ( s[i]=='('){
                 count++;
-            }
-            if  ( count>0&& s[i]==')'){
-                count--;
-            }
-            maxcount= max( count, maxcount);
+            ans=max(ans, count);
 
+            }
+            else if ( s[i]==')'){
+ count--;
+            }
 
+          
         }
-        return maxcount;
-        
+        return ans;
     }
 };
